@@ -55,18 +55,8 @@ For the driver, this parts is really spaghetti code due to the way all
 these libraries evolved. Jérémie will take a stab at detangling the
 code and removing the omp dependency.
 
-
-Nathan made progress on testing the 4.07<->4.08 migrations, which we
-expect will help find the bug blocking the 4.08 upgrade.
-
-We discussed what tests people will have to write when modifying the
-parsetree once the final system is in place. The experience should be
-as smooth as possible so that modifying the `Parsetree` doesn't prove
-to be overly difficult for people working on the compiler. We
-mentioned the idea of a system where the developer modifying the
-parsetree would just have to write code snippets that would be parsed
-into parts of the Parsetree that changed, and the system would test
-the migration functions and report if they are wrong.
-
-For now though, we are focusing on porting the `ppx` library since
-this will unblock all the downstream work on ppx rewriters.
+Nathan continued debugging the 4.07<->4.08 migrations. Some failures
+were due to wrong locations being produced and this is now fixed.
+However the test are still failing and producing a large amount of
+output which is making Dune crash :/ We discussed a few ideas to
+reduce the output and continue debugging.
