@@ -18,4 +18,4 @@ Sonja just joined the team, welcome! She's working at Tarides and will help with
 
 We're considering a new and simpler plan to ease the maintenance of the PPX ecosystem. The wide adoption of dune and the rise of new tools such as duniverse makes it reasonable for a small team of PPX maintainers to deal with OCaml releases and upgrade the whole ecosystem at once.
 
-With that in mind, we'll focus on work that benefits both the original plan and the one mentioned above.
+With that in mind, we'll focus on work that benefits both the original plan and the one mentioned above. We'll decide whether to continue with the current plan or switch to the new one when the whole team is present.
