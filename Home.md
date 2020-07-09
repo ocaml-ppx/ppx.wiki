@@ -7,6 +7,7 @@ Dev meetings
 
 We have a video conference meeting every week.
 
+- [09/07/2020](dev-meeting-20200709)
 - [02/07/2020](dev-meeting-20200702)
 - [25/06/2020](dev-meeting-20200625)
 - [12/06/2020](dev-meeting-20200612)
