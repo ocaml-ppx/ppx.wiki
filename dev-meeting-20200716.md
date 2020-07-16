@@ -13,7 +13,7 @@ Present at the meeting:
 
 ## Meeting notes
 
-Nathan haven't had time to do much work on documentation so not much progress on this since last week.
+Nathan hasn't had time to do much work on documentation so not much progress on this since last week.
 
 Sonja opened the WIP PR for jsoo's PPX. It seems that the OMP `Ast_mapper` that was exposed for other reasons than internal tests since it is referred to in the documentation. We'll wait for more input from the maintainers on this. It is likely that this can be replaced by other solutions more aligned with the recent tooling that might not have been available at the time.
 
